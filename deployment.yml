@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: calculator
-        image: shamashaik19/calculator-devsecops:latest
+        image: shamashaik19/calculator-app:latest
         ports:
         - containerPort: 5000
 
